@@ -1,2 +1,4 @@
 ./rustlings
 ./index/targets
+./error_handling/targets
+./lifetime/targets
